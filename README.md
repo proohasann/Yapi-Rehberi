@@ -15,10 +15,12 @@ Son sürüm: [**Releases**](https://github.com/proohasann/Yapi-Rehberi/releases/
 ### Linux (önerilen: AppImage)
 
 1. `Yapi-Rehberi-1.3.1-linux-x86_64.AppImage` ve `kur.sh` dosyalarını **aynı klasöre** indirin.
-2. Terminalde o klasörde tek komut:
-```bash
-bash kur.sh
-```
+2. Terminalde o klasörde tek komut çalıştırın:
+
+   ```bash
+   bash kur.sh
+   ```
+
    (Dosya yöneticisinde `kur.sh`'ye sağ tık → "Terminalde çalıştır" da olur.) Uygulama menüsüne ve masaüstüne **Yapı Rehberi** kısayolu eklenir; dosya `~/Applications/Yapi-Rehberi.AppImage` olarak durur.
 3. Kaldırmak için: `bash kur.sh --kaldir`
 
