@@ -1,15 +1,15 @@
 {
-  "version": "1.4.2",
-  "notes": "## Yenilikler\n- **Windows kurulum düzeltmesi:** Önceki sürümlerde kurulum \"tamamlandı\" diyor ama uygulama bilgisayara yazılmıyordu. Düzeltildi.\n- **Yeni uygulama simgesi.**\n- **Küçük telefon ekranlarında** Ana Sayfa kartının sağa taşması düzeltildi.\n- Önceki sürümün yenilikleri: yeni tasarım, geri bildirime fotoğraf ekleme, açık/koyu tema.\n\n## Güvenlik\n- Yayın paketlerine hiçbir erişim anahtarı gömülmez.\n- Güncellemeler imzalıdır; imzası doğrulanmayan paket kurulmaz.",
-  "pub_date": "2026-12-05T16:00:30Z",
+  "version": "1.4.3",
+  "notes": "## Yenilikler\n- **Windows'ta yeni tasarım artık görünüyor:** Eski sürümden kalan önbellek yeni arayüzün yüklenmesini engelliyordu. Düzeltildi; projeleriniz ve ayarlarınız korunur.\n- **Kurulum ekranı sadeleştirildi:** Bitiş sayfasındaki etiketsiz kutu kaldırıldı; masaüstü kısayolu otomatik oluşturulur.\n- **Windows kurulum düzeltmesi:** Önceki sürümlerde kurulum \"tamamlandı\" diyor ama uygulama bilgisayara yazılmıyordu. Düzeltildi.\n- **Yeni uygulama simgesi.**\n- **Küçük telefon ekranlarında** Ana Sayfa kartının sağa taşması düzeltildi.\n- Önceki sürümün yenilikleri: yeni tasarım, geri bildirime fotoğraf ekleme, açık/koyu tema.\n\n## Güvenlik\n- Yayın paketlerine hiçbir erişim anahtarı gömülmez.\n- Güncellemeler imzalıdır; imzası doğrulanmayan paket kurulmaz.",
+  "pub_date": "2026-12-05T16:22:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakl6T3NVV2RsNUFuRDdIY09GY0wvYnZKOGZneXBnZXIyQUM5SVpHK3B1YXMzc1F1cXNmTlYrT3MzNkpYdEV2bDFReGEwSXlTeVVOa2pJdzdiWXhxRDViZ1hEUmc1V2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg2NDMwCWZpbGU6WWFwxLEgUmVoYmVyaV8xLjQuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS40LjIKVjFJSWFQMFJqVU5TYnhQcmV3aTdRRTJUaDVqbVgwKzJsaDNXN05yMmJ1ajJyNkZLaFUyODdzTzNIVXQydmc4b1ZQV0xhQ2FYd2FzdHJkV0ZDODFYQ3c9PQo=",
-      "url": "https://github.com/proohasann/Yapi-Rehberi/releases/download/v1.4.2/Yapi-Rehberi-Setup-1.4.2.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakl6T3NVV2RsNU5oWG1sRTRzeU9EcGhCaVJtcWZsNkZJVXVaSWZTd3NMd3R2ZUxDL2t3aEdHaTNQbTZ2UTlybDA1MFE4bE9UVDNnM3pQSExQeDlZYzV4VVI2VFM0c1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg3NzIwCWZpbGU6WWFwxLEgUmVoYmVyaV8xLjQuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS40LjMKRnBnd3o2NFpnQlVORE96eEF0dGoxblE0NFhzem8wWGpoOWZLMzZScnA3SEdqTkFXbFg2Z0NWODVvV2xHZ0lhOFZuQk0wUHJiV1Q4Q1NES21SbUtiQXc9PQo=",
+      "url": "https://github.com/proohasann/Yapi-Rehberi/releases/download/v1.4.3/Yapi-Rehberi-Setup-1.4.3.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakl6T3NVV2RsNUpXUmtYWDQ1c1RVVzVjenhKamtyZi9qSyt2a0IweCtjOFRMM1FwYytnOExUVzF1bm1wR1VOV0F1d3AvM25XU1VBNDM5QmFGRk41dlZFVnhKTFVGU3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg2NDExCWZpbGU6eWFwaS1yZWhiZXJpXzEuNC4yX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS40LjIKdlVQTU9idUY4OWZBS2pvamVjTFJtak1ScHdVMEpyT1JrL0JsSG1MejZjd2l2TGJvdGdSdE03MmRHM0k4S2pOYXR4bk82aXVxR1I1ME9ZSE1VRlhlQVE9PQo=",
-      "url": "https://github.com/proohasann/Yapi-Rehberi/releases/download/v1.4.2/Yapi-Rehberi-1.4.2-linux-x86_64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakl6T3NVV2RsNUFHQlVuaTcwZHoyd0l1MFYxWkdYRjRxTE55MGZod2V5Y25XZm9RMyt6SjdKbThRL2JuMDJocXRLa1hqbEhiWm1obGRoM29lTVpHV2J2M3BvdG10SkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg3NzAxCWZpbGU6eWFwaS1yZWhiZXJpXzEuNC4zX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS40LjMKT3FHU2NDdTIrTFRtWTdRTEpiUk9peDY2dnZ1cnA4K2J0eFpobzJWaEFBYjRMVlJ0L3pDRGNiU0ZiN3hzYXN2MFNyTEhYTFhtd3NPdGl3Ry9aZlptQlE9PQo=",
+      "url": "https://github.com/proohasann/Yapi-Rehberi/releases/download/v1.4.3/Yapi-Rehberi-1.4.3-linux-x86_64.AppImage"
     }
   }
 }
