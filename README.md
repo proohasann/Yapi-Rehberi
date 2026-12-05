@@ -1,29 +1,48 @@
 # Yapı Rehberi
 
-Deprem yönetmeliği (TBDY) ve yapı mevzuatı için kaynak arama ve yönetmelik asistanı.
+Deprem yönetmeliği (TBDY) ve yapı mevzuatı için kaynak arama, yönetmelik asistanı ve mühendislik araçları.
 
-## İndir
+## İndir ve kur
 
 Son sürüm: [**Releases**](https://github.com/proohasann/Yapi-Rehberi/releases/latest)
 
-| Sistem | Dosya |
-|---|---|
-| Windows | `Yapi-Rehberi-1.2.0-windows-x64-portable.exe` (kurulum gerektirmez, çift tıkla aç) |
-| Linux | `Yapi-Rehberi-1.2.0-linux-x86_64.AppImage` veya `.deb` |
+### Windows
 
-**Linux (AppImage):**
+1. `Yapi-Rehberi-Setup-1.3.1.exe` dosyasını indirip çift tıklayın.
+2. Windows SmartScreen uyarırsa: **Ek bilgi → Yine de çalıştır**. (Uygulama henüz ücretli bir sertifikayla imzalı değil; güncellemeler ayrıca kendi anahtarımızla imzalıdır.)
+3. Kurulum sihirbazını izleyin. Başlat menüsünde ve masaüstünde **Yapı Rehberi** kısayolu oluşur; Ayarlar → Uygulamalar'dan kaldırılabilir.
+
+### Linux (önerilen: AppImage)
+
+1. `Yapi-Rehberi-1.3.1-linux-x86_64.AppImage` ve `kur.sh` dosyalarını **aynı klasöre** indirin.
+2. Terminalde o klasörde tek komut:
 ```bash
-chmod +x Yapi-Rehberi-1.2.0-linux-x86_64.AppImage
-./Yapi-Rehberi-1.2.0-linux-x86_64.AppImage
+bash kur.sh
 ```
+   (Dosya yöneticisinde `kur.sh`'ye sağ tık → "Terminalde çalıştır" da olur.) Uygulama menüsüne ve masaüstüne **Yapı Rehberi** kısayolu eklenir; dosya `~/Applications/Yapi-Rehberi.AppImage` olarak durur.
+3. Kaldırmak için: `bash kur.sh --kaldir`
 
-**Linux (deb):** `sudo apt install ./Yapi-Rehberi-1.2.0-linux-amd64.deb`
+**Gereksinimler:** güncel bir dağıtım (Ubuntu 24.04+, Fedora 40+, Arch vb.) ve FUSE 2 (`libfuse2` / `fuse2` / `fuse-libs`). AppImage WebKitGTK'yi içinde taşır; açılmazsa `libwebkit2gtk-4.1-0`, `libgtk-3-0` ve `libxcb-cursor0` paketlerinin kurulu olduğundan emin olun.
+
+### Linux (.deb, sistem kurulumu isteyenler için)
+
+```bash
+sudo apt install ./Yapi-Rehberi-1.3.1-linux-amd64.deb
+```
+**.deb kendini güncellemez; yeni sürümü elle indirip aynı komutla kurun.**
+
+## Otomatik güncelleme
+
+Windows ve Linux (AppImage) sürümleri açılışta GitHub Releases'ı denetler; yeni sürüm varsa sorar, onaylarsanız indirip kendini günceller ve yeniden başlar. İnternet yoksa uygulama sessizce çevrimdışı çalışır. Elle denetlemek için: **Ayarlar → Güncellemeleri denetle**.
 
 ## Özellikler
 
 - TBDY ve mevzuat içinde hızlı arama
-- Bina profiline göre ilgili maddeler
+- Bina profiline göre ilgili maddeler ve ön değerlendirme
 - Yönetmelik asistanı
+- Birim dönüştürücü (Serbest Mod), yük aktarımı, kesit/kiriş hesapları, TAKS/KAKS hesabı
+- Belediye ve yerel mevzuat: il/ilçe seçince e-İmar bağlantıları ve resmi sorgu araçları
+- Bağlantılar cihazın kendi tarayıcısında açılır
 - Çevrimdışı çalışır
 
 Geliştirici: Hasan Karadağ
