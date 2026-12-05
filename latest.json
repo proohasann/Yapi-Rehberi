@@ -1,0 +1,15 @@
+{
+  "version": "1.4.1",
+  "notes": "## Yenilikler\n- **Yeni uygulama simgesi.**\n- **Küçük telefon ekranlarında** Ana Sayfa kartının sağa taşması düzeltildi.\n- **Daha kolay indirme:** Release sayfasında yalnızca Windows ve Linux dosyası bulunur.\n- Önceki sürümün yenilikleri: yeni tasarım, geri bildirime fotoğraf ekleme, açık/koyu tema.\n\n## Güvenlik\n- Yayın paketlerine hiçbir erişim anahtarı gömülmez.\n- Güncellemeler imzalıdır; imzası doğrulanmayan paket kurulmaz.",
+  "pub_date": "2026-12-05T14:54:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakl6T3NVV2RsNUtBUFd1U2Vra05EeW1mcDVWOVYrcXo2TTcyVWZOQWdBeVZZYzFsZlR4cFdnL2tuQlZ5aXVGY1J4ZEJIZEVXbmVCbXI5SlB5Y3pwTnB5ZE0xaWZhRmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgyNDQwCWZpbGU6WWFwxLEgUmVoYmVyaV8xLjQuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS40LjEKZVNXOTZXYmZTYnZiYlhMUXJ6N1BRZmhRZW1RUWh1bTloRFRKMDJkSDViNmpGRjF0Z21GM1Vzb1NXL1hzaDAxblZpUGV1d2NaUnBHNklmdHMrRnQrQXc9PQo=",
+      "url": "https://github.com/proohasann/Yapi-Rehberi/releases/download/v1.4.1/Yapi-Rehberi-Setup-1.4.1.exe"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakl6T3NVV2RsNVBRbTBFYUFXUEJ5SGZ0ZFUvSXhFbXJIUExnN0I3VzRVcS80c1FETUt0Mml1UWNUVjJkWlpMcWJUQTRKaDI4TVh4bVdFUGxCN0FqQUJKYWpKc09uR0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgyNDIyCWZpbGU6eWFwaS1yZWhiZXJpXzEuNC4xX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS40LjEKMi9IU2RKbzJuUmErUFg5S3I4SnZFK0NPay9IZzB3dVplN21YR3FnaFNxQWlwbGtwaGI5OXgraW1Md0ZXWUNZM3IrUFU2TGxXVUc0NU92bGJwQjZxQ2c9PQo=",
+      "url": "https://github.com/proohasann/Yapi-Rehberi/releases/download/v1.4.1/Yapi-Rehberi-1.4.1-linux-x86_64.AppImage"
+    }
+  }
+}
