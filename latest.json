@@ -1,15 +1,15 @@
 {
-  "version": "1.4.3",
-  "notes": "## Yenilikler\n- **Windows'ta yeni tasarım artık görünüyor:** Eski sürümden kalan önbellek yeni arayüzün yüklenmesini engelliyordu. Düzeltildi; projeleriniz ve ayarlarınız korunur.\n- **Kurulum ekranı sadeleştirildi:** Bitiş sayfasındaki etiketsiz kutu kaldırıldı; masaüstü kısayolu otomatik oluşturulur.\n- **Windows kurulum düzeltmesi:** Önceki sürümlerde kurulum \"tamamlandı\" diyor ama uygulama bilgisayara yazılmıyordu. Düzeltildi.\n- **Yeni uygulama simgesi.**\n- **Küçük telefon ekranlarında** Ana Sayfa kartının sağa taşması düzeltildi.\n- Önceki sürümün yenilikleri: yeni tasarım, geri bildirime fotoğraf ekleme, açık/koyu tema.\n\n## Güvenlik\n- Yayın paketlerine hiçbir erişim anahtarı gömülmez.\n- Güncellemeler imzalıdır; imzası doğrulanmayan paket kurulmaz.",
-  "pub_date": "2026-12-05T16:22:00Z",
+  "version": "1.4.4",
+  "notes": "## Yenilikler\n- **Temayla uyumlu açılır seçiciler:** İl, ilçe, taşıyıcı sistem, zemin sınıfı ve tüm açılır menüler uygulama temasına (açık/koyu) uyumlu, aranabilir modern seçiciye geçirildi.\n- **Resmî sorgu araçlarına doğrudan bağlantılar:** Tüm Türkiye'de geçerli resmî sorgu araçları tek dokunuşla açılan belirgin bağlantı kartlarına dönüştürüldü.\n- **Mobilde yönetmelik okuyucu düzeltildi:** Yönetmelik bölüm düğmelerine tıklandığında içeriğin açılmaması ve başlık alanının üst üste binmesi giderildi.\n- **Yeni uygulama simgesi** ve önceki sürümün tüm masaüstü/mobil iyileştirmeleri.\n\n## Güvenlik\n- Yayın paketlerine hiçbir erişim anahtarı gömülmez.\n- Güncellemeler imzalıdır; imzası doğrulanmayan paket kurulmaz.",
+  "pub_date": "2026-12-06T10:43:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakl6T3NVV2RsNU5oWG1sRTRzeU9EcGhCaVJtcWZsNkZJVXVaSWZTd3NMd3R2ZUxDL2t3aEdHaTNQbTZ2UTlybDA1MFE4bE9UVDNnM3pQSExQeDlZYzV4VVI2VFM0c1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg3NzIwCWZpbGU6WWFwxLEgUmVoYmVyaV8xLjQuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS40LjMKRnBnd3o2NFpnQlVORE96eEF0dGoxblE0NFhzem8wWGpoOWZLMzZScnA3SEdqTkFXbFg2Z0NWODVvV2xHZ0lhOFZuQk0wUHJiV1Q4Q1NES21SbUtiQXc9PQo=",
-      "url": "https://github.com/proohasann/Yapi-Rehberi/releases/download/v1.4.3/Yapi-Rehberi-Setup-1.4.3.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakl6T3NVV2RsNUlyVFRoUFA4M295eEJkTWQwMkFNZ2FXTG1VQVVEdERwcDdjOHlzUFV0b2c3b0ZuVHJ6VTlHT0gzTmN2VXlrSXJuOXU0TEllRnpBdW9hejFYMTJsWVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUzNzg2CWZpbGU6WWFwxLEgUmVoYmVyaV8xLjQuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS40LjQKTjIzdlZUN21EVGdDUGN2QkhmVWROVG90aC9QS3BnVSsxVjRFRzVkSHJJRHgxOG1mNEVZaTVKVng0QXVDc0NWcmtUdzAwZWpOcGtERmF6ZlltWkgwREE9PQo=",
+      "url": "https://github.com/proohasann/Yapi-Rehberi/releases/download/v1.4.4/Yapi-Rehberi-Setup-1.4.4.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakl6T3NVV2RsNUFHQlVuaTcwZHoyd0l1MFYxWkdYRjRxTE55MGZod2V5Y25XZm9RMyt6SjdKbThRL2JuMDJocXRLa1hqbEhiWm1obGRoM29lTVpHV2J2M3BvdG10SkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg3NzAxCWZpbGU6eWFwaS1yZWhiZXJpXzEuNC4zX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS40LjMKT3FHU2NDdTIrTFRtWTdRTEpiUk9peDY2dnZ1cnA4K2J0eFpobzJWaEFBYjRMVlJ0L3pDRGNiU0ZiN3hzYXN2MFNyTEhYTFhtd3NPdGl3Ry9aZlptQlE9PQo=",
-      "url": "https://github.com/proohasann/Yapi-Rehberi/releases/download/v1.4.3/Yapi-Rehberi-1.4.3-linux-x86_64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakl6T3NVV2RsNUdWNDAyVGtzZ2FHajNFcGhnY2dEWjdPbzY5RmpDTFJaVENKeWt4cVRIUU9SeGpYWkZlSHZZT1BlSGZ6WkpIY1VUM1gxejNObGI4cVhrZjhQY3hwVHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUzNzI1CWZpbGU6eWFwaS1yZWhiZXJpXzEuNC40X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS40LjQKSTlCR3Z2ekRTMms2WDY5R0h0OXJzT2pabG9JR0tSWDVGQkQrWCtKL3lubzFVL1JEZ1J3bzVvVmlkem9hVStHM1RINzBRU3o5Q2xyQ0hFM0wrcVgwREE9PQo=",
+      "url": "https://github.com/proohasann/Yapi-Rehberi/releases/download/v1.4.4/Yapi-Rehberi-1.4.4-linux-x86_64.AppImage"
     }
   }
 }
