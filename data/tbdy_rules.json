@@ -1,0 +1,770 @@
+{
+ "source": "github",
+ "synced_at": "2026-12-13T00:00:00+00:00",
+ "table41": [
+  {
+   "id": 1,
+   "order": "1.00000000000000000000",
+   "System Code": "A11",
+   "System Description": "Reinforced concrete moment-resisting frame, high ductility (example entry, verify against TBDY 2018 Table 4.1)",
+   "Ductility Level": {
+    "id": 9499540,
+    "value": "High",
+    "color": "green"
+   },
+   "Behavior Factor (R)": "8.0",
+   "Overstrength Factor (D)": "3.0",
+   "Max BYS - DTS 1": "8",
+   "Max BYS - DTS 1a": "8",
+   "Max BYS - DTS 2": "7",
+   "Max BYS - DTS 2a": "6",
+   "Max BYS - DTS 3": "5",
+   "Max BYS - DTS 3a": "4",
+   "Max BYS - DTS 4": "3",
+   "Max BYS - DTS 4a": "2",
+   "Applicability Filter Rules": [
+    {
+     "id": 1,
+     "value": "BYS determination - all systems, all DTS",
+     "order": "1.00000000000000000000"
+    },
+    {
+     "id": 2,
+     "value": "Plan irregularity check - high ductility frames, DTS 3 and above",
+     "order": "2.00000000000000000000"
+    },
+    {
+     "id": 3,
+     "value": "R and D factor verification - all systems",
+     "order": "3.00000000000000000000"
+    },
+    {
+     "id": 4,
+     "value": "Basement wall detailing - RC systems with basement",
+     "order": "4.00000000000000000000"
+    },
+    {
+     "id": 5,
+     "value": "Vertical irregularity check - mid-rise and above",
+     "order": "5.00000000000000000000"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "order": "2.00000000000000000000",
+   "System Code": "A12",
+   "System Description": "Reinforced concrete frame with structural walls, high ductility (example entry, verify against TBDY 2018 Table 4.1)",
+   "Ductility Level": {
+    "id": 9499540,
+    "value": "High",
+    "color": "green"
+   },
+   "Behavior Factor (R)": "7.0",
+   "Overstrength Factor (D)": "2.5",
+   "Max BYS - DTS 1": "8",
+   "Max BYS - DTS 1a": "8",
+   "Max BYS - DTS 2": "8",
+   "Max BYS - DTS 2a": "7",
+   "Max BYS - DTS 3": "6",
+   "Max BYS - DTS 3a": "5",
+   "Max BYS - DTS 4": "4",
+   "Max BYS - DTS 4a": "3",
+   "Applicability Filter Rules": [
+    {
+     "id": 1,
+     "value": "BYS determination - all systems, all DTS",
+     "order": "1.00000000000000000000"
+    },
+    {
+     "id": 2,
+     "value": "Plan irregularity check - high ductility frames, DTS 3 and above",
+     "order": "2.00000000000000000000"
+    },
+    {
+     "id": 3,
+     "value": "R and D factor verification - all systems",
+     "order": "3.00000000000000000000"
+    },
+    {
+     "id": 4,
+     "value": "Basement wall detailing - RC systems with basement",
+     "order": "4.00000000000000000000"
+    },
+    {
+     "id": 5,
+     "value": "Vertical irregularity check - mid-rise and above",
+     "order": "5.00000000000000000000"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "order": "3.00000000000000000000",
+   "System Code": "C11",
+   "System Description": "Reinforced concrete wall system, limited ductility (example entry, verify against TBDY 2018 Table 4.1)",
+   "Ductility Level": {
+    "id": 9499541,
+    "value": "Limited",
+    "color": "orange"
+   },
+   "Behavior Factor (R)": "4.0",
+   "Overstrength Factor (D)": "2.5",
+   "Max BYS - DTS 1": "6",
+   "Max BYS - DTS 1a": "6",
+   "Max BYS - DTS 2": "5",
+   "Max BYS - DTS 2a": "4",
+   "Max BYS - DTS 3": "3",
+   "Max BYS - DTS 3a": "3",
+   "Max BYS - DTS 4": "2",
+   "Max BYS - DTS 4a": "1",
+   "Applicability Filter Rules": [
+    {
+     "id": 1,
+     "value": "BYS determination - all systems, all DTS",
+     "order": "1.00000000000000000000"
+    },
+    {
+     "id": 3,
+     "value": "R and D factor verification - all systems",
+     "order": "3.00000000000000000000"
+    },
+    {
+     "id": 4,
+     "value": "Basement wall detailing - RC systems with basement",
+     "order": "4.00000000000000000000"
+    },
+    {
+     "id": 5,
+     "value": "Vertical irregularity check - mid-rise and above",
+     "order": "5.00000000000000000000"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "order": "4.00000000000000000000",
+   "System Code": "D11",
+   "System Description": "Mixed system combining reinforced concrete frames and walls (example entry, verify against TBDY 2018 Table 4.1)",
+   "Ductility Level": {
+    "id": 9499542,
+    "value": "Mixed",
+    "color": "yellow"
+   },
+   "Behavior Factor (R)": "5.0",
+   "Overstrength Factor (D)": "2.5",
+   "Max BYS - DTS 1": "7",
+   "Max BYS - DTS 1a": "7",
+   "Max BYS - DTS 2": "6",
+   "Max BYS - DTS 2a": "5",
+   "Max BYS - DTS 3": "4",
+   "Max BYS - DTS 3a": "4",
+   "Max BYS - DTS 4": "3",
+   "Max BYS - DTS 4a": "2",
+   "Applicability Filter Rules": [
+    {
+     "id": 1,
+     "value": "BYS determination - all systems, all DTS",
+     "order": "1.00000000000000000000"
+    },
+    {
+     "id": 3,
+     "value": "R and D factor verification - all systems",
+     "order": "3.00000000000000000000"
+    },
+    {
+     "id": 4,
+     "value": "Basement wall detailing - RC systems with basement",
+     "order": "4.00000000000000000000"
+    },
+    {
+     "id": 5,
+     "value": "Vertical irregularity check - mid-rise and above",
+     "order": "5.00000000000000000000"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "order": "5.00000000000000000000",
+   "System Code": "M11",
+   "System Description": "Confined masonry system, limited ductility (example entry, verify against TBDY 2018 Table 4.1)",
+   "Ductility Level": {
+    "id": 9499541,
+    "value": "Limited",
+    "color": "orange"
+   },
+   "Behavior Factor (R)": "2.0",
+   "Overstrength Factor (D)": "1.5",
+   "Max BYS - DTS 1": "3",
+   "Max BYS - DTS 1a": "3",
+   "Max BYS - DTS 2": "2",
+   "Max BYS - DTS 2a": "2",
+   "Max BYS - DTS 3": "1",
+   "Max BYS - DTS 3a": "1",
+   "Max BYS - DTS 4": "1",
+   "Max BYS - DTS 4a": "1",
+   "Applicability Filter Rules": [
+    {
+     "id": 1,
+     "value": "BYS determination - all systems, all DTS",
+     "order": "1.00000000000000000000"
+    },
+    {
+     "id": 3,
+     "value": "R and D factor verification - all systems",
+     "order": "3.00000000000000000000"
+    }
+   ]
+  }
+ ],
+ "clauses": [
+  {
+   "id": 1,
+   "order": "1.00000000000000000000",
+   "Clause Number": "4.2.1",
+   "Chapter / Section Title": "Building Height Class (BYS) Determination",
+   "Technical Requirement Summary": "The building height class (BYS) must be determined from the storey count and total building height and used to select the applicable structural requirements.",
+   "Checklist Item": "Determine the BYS class from storey count and total height. Record the BYS value on the project cover sheet.",
+   "Criticality Level": {
+    "id": 9499543,
+    "value": "Mandatory",
+    "color": "red"
+   },
+   "Check Type": {
+    "id": 9499551,
+    "value": "Documentation",
+    "color": "gray"
+   },
+   "Applicability Filter Rules": [
+    {
+     "id": 1,
+     "value": "BYS determination - all systems, all DTS",
+     "order": "1.00000000000000000000"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "order": "2.00000000000000000000",
+   "Clause Number": "4.4.2",
+   "Chapter / Section Title": "Plan Irregularity Assessment",
+   "Technical Requirement Summary": "Plan irregularities must be evaluated at each floor level and their type documented, as they affect the permitted analysis method and behavior factor use.",
+   "Checklist Item": "Evaluate each floor plan for plan irregularity. Document the irregularity type and the floors where it occurs.",
+   "Criticality Level": {
+    "id": 9499544,
+    "value": "Conditional",
+    "color": "orange"
+   },
+   "Check Type": {
+    "id": 9499550,
+    "value": "Irregularity Check",
+    "color": "pink"
+   },
+   "Applicability Filter Rules": [
+    {
+     "id": 2,
+     "value": "Plan irregularity check - high ductility frames, DTS 3 and above",
+     "order": "2.00000000000000000000"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "order": "3.00000000000000000000",
+   "Clause Number": "5.2.1",
+   "Chapter / Section Title": "Behavior Factor and Overstrength Factor Selection",
+   "Technical Requirement Summary": "The behavior factor R and overstrength factor D must correspond to the selected structural system and its ductility level.",
+   "Checklist Item": "Verify that R and D match the selected structural system and ductility level in Table 4.1. Record both values in the calculation report.",
+   "Criticality Level": {
+    "id": 9499543,
+    "value": "Mandatory",
+    "color": "red"
+   },
+   "Check Type": {
+    "id": 9499546,
+    "value": "Calculation",
+    "color": "blue"
+   },
+   "Applicability Filter Rules": [
+    {
+     "id": 3,
+     "value": "R and D factor verification - all systems",
+     "order": "3.00000000000000000000"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "order": "4.00000000000000000000",
+   "Clause Number": "7.3.4",
+   "Chapter / Section Title": "Basement Wall Detailing",
+   "Technical Requirement Summary": "Basement walls in buildings with a basement must meet the detailing requirements for reinforcement and boundary elements.",
+   "Checklist Item": "Confirm basement wall reinforcement layout, boundary element detailing and wall thickness on the structural drawings.",
+   "Criticality Level": {
+    "id": 9499544,
+    "value": "Conditional",
+    "color": "orange"
+   },
+   "Check Type": {
+    "id": 9499547,
+    "value": "Detailing",
+    "color": "purple"
+   },
+   "Applicability Filter Rules": [
+    {
+     "id": 4,
+     "value": "Basement wall detailing - RC systems with basement",
+     "order": "4.00000000000000000000"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "order": "5.00000000000000000000",
+   "Clause Number": "4.5.3",
+   "Chapter / Section Title": "Vertical Irregularity Limits",
+   "Technical Requirement Summary": "Stiffness and mass changes between adjacent storeys must stay within the code limits to avoid vertical irregularity.",
+   "Checklist Item": "Compare stiffness and mass ratios between adjacent storeys. Flag the building for review if any limit is exceeded.",
+   "Criticality Level": {
+    "id": 9499545,
+    "value": "Warning",
+    "color": "yellow"
+   },
+   "Check Type": {
+    "id": 9499548,
+    "value": "Geometry Check",
+    "color": "cyan"
+   },
+   "Applicability Filter Rules": [
+    {
+     "id": 5,
+     "value": "Vertical irregularity check - mid-rise and above",
+     "order": "5.00000000000000000000"
+    }
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "id": 1,
+   "order": "1.00000000000000000000",
+   "Rule Name": "BYS determination - all systems, all DTS",
+   "Applicable DTS": [
+    {
+     "id": 9499552,
+     "value": "DTS 1",
+     "color": "blue"
+    },
+    {
+     "id": 9499553,
+     "value": "DTS 1a",
+     "color": "cyan"
+    },
+    {
+     "id": 9499554,
+     "value": "DTS 2",
+     "color": "green"
+    },
+    {
+     "id": 9499555,
+     "value": "DTS 2a",
+     "color": "yellow"
+    },
+    {
+     "id": 9499556,
+     "value": "DTS 3",
+     "color": "orange"
+    },
+    {
+     "id": 9499557,
+     "value": "DTS 3a",
+     "color": "brown"
+    },
+    {
+     "id": 9499558,
+     "value": "DTS 4",
+     "color": "red"
+    },
+    {
+     "id": 9499559,
+     "value": "DTS 4a",
+     "color": "purple"
+    }
+   ],
+   "Min BYS": "1",
+   "Max BYS": "8",
+   "Min Story Count": "1",
+   "Max Story Count": "30",
+   "Basement Condition": {
+    "id": 9499560,
+    "value": "Any",
+    "color": "gray"
+   },
+   "Irregularity Condition": {
+    "id": 9499563,
+    "value": "Any",
+    "color": "gray"
+   },
+   "Regulation Clause": [
+    {
+     "id": 1,
+     "value": "4.2.1",
+     "order": "1.00000000000000000000"
+    }
+   ],
+   "Structural System": [
+    {
+     "id": 1,
+     "value": "A11",
+     "order": "1.00000000000000000000"
+    },
+    {
+     "id": 2,
+     "value": "A12",
+     "order": "2.00000000000000000000"
+    },
+    {
+     "id": 3,
+     "value": "C11",
+     "order": "3.00000000000000000000"
+    },
+    {
+     "id": 4,
+     "value": "D11",
+     "order": "4.00000000000000000000"
+    },
+    {
+     "id": 5,
+     "value": "M11",
+     "order": "5.00000000000000000000"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "order": "2.00000000000000000000",
+   "Rule Name": "Plan irregularity check - high ductility frames, DTS 3 and above",
+   "Applicable DTS": [
+    {
+     "id": 9499556,
+     "value": "DTS 3",
+     "color": "orange"
+    },
+    {
+     "id": 9499557,
+     "value": "DTS 3a",
+     "color": "brown"
+    },
+    {
+     "id": 9499558,
+     "value": "DTS 4",
+     "color": "red"
+    },
+    {
+     "id": 9499559,
+     "value": "DTS 4a",
+     "color": "purple"
+    }
+   ],
+   "Min BYS": "5",
+   "Max BYS": "8",
+   "Min Story Count": "4",
+   "Max Story Count": "15",
+   "Basement Condition": {
+    "id": 9499560,
+    "value": "Any",
+    "color": "gray"
+   },
+   "Irregularity Condition": {
+    "id": 9499565,
+    "value": "Plan Irregularity Present",
+    "color": "orange"
+   },
+   "Regulation Clause": [
+    {
+     "id": 2,
+     "value": "4.4.2",
+     "order": "2.00000000000000000000"
+    }
+   ],
+   "Structural System": [
+    {
+     "id": 1,
+     "value": "A11",
+     "order": "1.00000000000000000000"
+    },
+    {
+     "id": 2,
+     "value": "A12",
+     "order": "2.00000000000000000000"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "order": "3.00000000000000000000",
+   "Rule Name": "R and D factor verification - all systems",
+   "Applicable DTS": [
+    {
+     "id": 9499554,
+     "value": "DTS 2",
+     "color": "green"
+    },
+    {
+     "id": 9499555,
+     "value": "DTS 2a",
+     "color": "yellow"
+    },
+    {
+     "id": 9499556,
+     "value": "DTS 3",
+     "color": "orange"
+    },
+    {
+     "id": 9499552,
+     "value": "DTS 1",
+     "color": "blue"
+    },
+    {
+     "id": 9499553,
+     "value": "DTS 1a",
+     "color": "cyan"
+    },
+    {
+     "id": 9499557,
+     "value": "DTS 3a",
+     "color": "brown"
+    },
+    {
+     "id": 9499558,
+     "value": "DTS 4",
+     "color": "red"
+    },
+    {
+     "id": 9499559,
+     "value": "DTS 4a",
+     "color": "purple"
+    }
+   ],
+   "Min BYS": "1",
+   "Max BYS": "8",
+   "Min Story Count": "1",
+   "Max Story Count": "30",
+   "Basement Condition": {
+    "id": 9499560,
+    "value": "Any",
+    "color": "gray"
+   },
+   "Irregularity Condition": {
+    "id": 9499563,
+    "value": "Any",
+    "color": "gray"
+   },
+   "Regulation Clause": [
+    {
+     "id": 3,
+     "value": "5.2.1",
+     "order": "3.00000000000000000000"
+    }
+   ],
+   "Structural System": [
+    {
+     "id": 1,
+     "value": "A11",
+     "order": "1.00000000000000000000"
+    },
+    {
+     "id": 2,
+     "value": "A12",
+     "order": "2.00000000000000000000"
+    },
+    {
+     "id": 3,
+     "value": "C11",
+     "order": "3.00000000000000000000"
+    },
+    {
+     "id": 4,
+     "value": "D11",
+     "order": "4.00000000000000000000"
+    },
+    {
+     "id": 5,
+     "value": "M11",
+     "order": "5.00000000000000000000"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "order": "4.00000000000000000000",
+   "Rule Name": "Basement wall detailing - RC systems with basement",
+   "Applicable DTS": [
+    {
+     "id": 9499554,
+     "value": "DTS 2",
+     "color": "green"
+    },
+    {
+     "id": 9499555,
+     "value": "DTS 2a",
+     "color": "yellow"
+    },
+    {
+     "id": 9499556,
+     "value": "DTS 3",
+     "color": "orange"
+    },
+    {
+     "id": 9499557,
+     "value": "DTS 3a",
+     "color": "brown"
+    },
+    {
+     "id": 9499558,
+     "value": "DTS 4",
+     "color": "red"
+    },
+    {
+     "id": 9499559,
+     "value": "DTS 4a",
+     "color": "purple"
+    }
+   ],
+   "Min BYS": "1",
+   "Max BYS": "8",
+   "Min Story Count": "1",
+   "Max Story Count": "30",
+   "Basement Condition": {
+    "id": 9499561,
+    "value": "With Basement",
+    "color": "blue"
+   },
+   "Irregularity Condition": {
+    "id": 9499563,
+    "value": "Any",
+    "color": "gray"
+   },
+   "Regulation Clause": [
+    {
+     "id": 4,
+     "value": "7.3.4",
+     "order": "4.00000000000000000000"
+    }
+   ],
+   "Structural System": [
+    {
+     "id": 1,
+     "value": "A11",
+     "order": "1.00000000000000000000"
+    },
+    {
+     "id": 2,
+     "value": "A12",
+     "order": "2.00000000000000000000"
+    },
+    {
+     "id": 3,
+     "value": "C11",
+     "order": "3.00000000000000000000"
+    },
+    {
+     "id": 4,
+     "value": "D11",
+     "order": "4.00000000000000000000"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "order": "5.00000000000000000000",
+   "Rule Name": "Vertical irregularity check - mid-rise and above",
+   "Applicable DTS": [
+    {
+     "id": 9499552,
+     "value": "DTS 1",
+     "color": "blue"
+    },
+    {
+     "id": 9499553,
+     "value": "DTS 1a",
+     "color": "cyan"
+    },
+    {
+     "id": 9499554,
+     "value": "DTS 2",
+     "color": "green"
+    },
+    {
+     "id": 9499555,
+     "value": "DTS 2a",
+     "color": "yellow"
+    },
+    {
+     "id": 9499556,
+     "value": "DTS 3",
+     "color": "orange"
+    },
+    {
+     "id": 9499557,
+     "value": "DTS 3a",
+     "color": "brown"
+    },
+    {
+     "id": 9499558,
+     "value": "DTS 4",
+     "color": "red"
+    },
+    {
+     "id": 9499559,
+     "value": "DTS 4a",
+     "color": "purple"
+    }
+   ],
+   "Min BYS": "3",
+   "Max BYS": "8",
+   "Min Story Count": "3",
+   "Max Story Count": "30",
+   "Basement Condition": {
+    "id": 9499560,
+    "value": "Any",
+    "color": "gray"
+   },
+   "Irregularity Condition": {
+    "id": 9499566,
+    "value": "Vertical Irregularity Present",
+    "color": "red"
+   },
+   "Regulation Clause": [
+    {
+     "id": 5,
+     "value": "4.5.3",
+     "order": "5.00000000000000000000"
+    }
+   ],
+   "Structural System": [
+    {
+     "id": 1,
+     "value": "A11",
+     "order": "1.00000000000000000000"
+    },
+    {
+     "id": 2,
+     "value": "A12",
+     "order": "2.00000000000000000000"
+    },
+    {
+     "id": 3,
+     "value": "C11",
+     "order": "3.00000000000000000000"
+    },
+    {
+     "id": 4,
+     "value": "D11",
+     "order": "4.00000000000000000000"
+    }
+   ]
+  }
+ ]
+}
