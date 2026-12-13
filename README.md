@@ -8,13 +8,13 @@ Son sürüm: [**Releases**](https://github.com/proohasann/Yapi-Rehberi/releases/
 
 ### Windows
 
-1. `Yapi-Rehberi-Setup-1.3.1.exe` dosyasını indirip çift tıklayın.
+1. Son sürüm sayfasından `Yapi-Rehberi-Setup-….exe` dosyasını indirip çift tıklayın.
 2. Windows SmartScreen uyarırsa: **Ek bilgi → Yine de çalıştır**. (Uygulama henüz ücretli bir sertifikayla imzalı değil; güncellemeler ayrıca kendi anahtarımızla imzalıdır.)
 3. Kurulum sihirbazını izleyin. Başlat menüsünde ve masaüstünde **Yapı Rehberi** kısayolu oluşur; Ayarlar → Uygulamalar'dan kaldırılabilir.
 
 ### Linux (önerilen: AppImage)
 
-1. `Yapi-Rehberi-1.3.1-linux-x86_64.AppImage` ve `kur.sh` dosyalarını **aynı klasöre** indirin.
+1. Son sürüm sayfasından `Yapi-Rehberi-…-linux-x86_64.AppImage` ve `kur.sh` dosyalarını **aynı klasöre** indirin.
 2. Terminalde o klasörde tek komut çalıştırın:
 
    ```bash
@@ -29,7 +29,7 @@ Son sürüm: [**Releases**](https://github.com/proohasann/Yapi-Rehberi/releases/
 ### Linux (.deb, sistem kurulumu isteyenler için)
 
 ```bash
-sudo apt install ./Yapi-Rehberi-1.3.1-linux-amd64.deb
+sudo apt install ./Yapi-Rehberi-*-linux-amd64.deb
 ```
 **.deb kendini güncellemez; yeni sürümü elle indirip aynı komutla kurun.**
 
