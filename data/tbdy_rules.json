@@ -1535,5 +1535,73 @@
       ],
       "Structural System": []
     }
+  ],
+  "changes": [
+    {
+      "date": "2026-08-05",
+      "area": "Proje / ruhsat",
+      "title": "Mimarlık ve mühendislik projeleri dijital (BIM/IFC) hazırlanacak",
+      "rg": "RG 05.08.2026 / 33331",
+      "summary": "Yönetmelik 1 Eylül 2027'de yürürlüğe giriyor. Modelin IFC olarak teslimi büyüklüğe ve şehre göre 2029–2032 arasında kademeli başlıyor; ≤2 katlı ve ≤200 m² müstakil yapılar kapsam dışı.",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/08/20260805-2.htm",
+      "affects": "Mimar, mühendis, ruhsat başvurusu yapan yapı sahibi",
+      "oldValue": "Proje çizim/PDF teslimi",
+      "newValue": "BIM modeli + IFC teslimi (kademeli 2029–2032)"
+    },
+    {
+      "date": "2026-07-01",
+      "area": "İmar",
+      "title": "Planlı Alanlar İmar Yönetmeliği değişikliği",
+      "rg": "RG 01.07.2026 / 33297",
+      "summary": "Planlı Alanlar İmar Yönetmeliğinde değişiklik yapıldı; uygulamadaki imar kontrolleri bu tarihli metne göre güncellendi.",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260701-7.htm",
+      "affects": "İmar uygulaması yapan herkes",
+      "oldValue": "Önceki PAİY metni",
+      "newValue": "RG 33297 ile değişik metin"
+    },
+    {
+      "date": "2026-02-03",
+      "area": "Maliyet",
+      "title": "2026 yapı yaklaşık birim maliyetleri yayımlandı",
+      "rg": "RG 03.02.2026 / 33157",
+      "summary": "1 Ocak 2026'dan geçerli resmî m² birim maliyetleri; yapı maliyeti ve yapı denetim hizmet bedeli bu değerlerle hesaplanır.",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/02/20260203-4.htm",
+      "affects": "Proje bedeli, yapı denetim bedeli ve maliyet hesabı yapanlar",
+      "oldValue": "2025 birim maliyetleri",
+      "newValue": "2026 birim maliyetleri"
+    },
+    {
+      "date": "2025-12-27",
+      "area": "Otopark",
+      "title": "Otopark Yönetmeliği değişikliği",
+      "rg": "RG 27.12.2025 / 33120",
+      "summary": "Hastanelerde otopark oranı 75 m²'den 85 m²'ye çıktı; Md. 10'daki parsel sınırı 250 m²'den 500 m²'ye çıktı.",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2025/12/20251227-6.htm",
+      "affects": "Hastane projeleri; 500 m² altı parseller",
+      "oldValue": "Hastane 75 m²'ye 1; Md. 10 sınırı 250 m²",
+      "newValue": "Hastane 85 m²'ye 1; Md. 10 sınırı 500 m²"
+    },
+    {
+      "date": "2025-11-07",
+      "area": "Sığınak",
+      "title": "Sığınak Yönetmeliği Md. 7 ve 8 yenilendi",
+      "rg": "RG 07.11.2025 / 33070",
+      "summary": "Muafiyetler (karma yapı, ≤50 yataklı konaklama, ≤25 yataklı sağlık, <2000 m² sanayi, depo, otopark, <5000 seyircili spor) ve kişi hesabı (yatak × 1,2; stadyumda kapasitenin %3'ü) değişti.",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2025/11/20251107-2.htm",
+      "affects": "Sığınak yapma yükümlülüğü olan yapılar",
+      "oldValue": "Önceki Md. 7–8 muafiyet ve kişi hesabı",
+      "newValue": "Yeni muafiyetler; yatak × 1,2; stadyumda %3"
+    },
+    {
+      "date": "2024-12-05",
+      "area": "Yapı denetim",
+      "title": "Yapı denetim hizmet bedeli oranları değişti",
+      "rg": "7534 sayılı Kanun md. 12",
+      "summary": "Oran inşaat alanı 1.000 m²'ye kadar %1,75; 1.001–50.000 m² %1,5; üstü %1,25 (4708 sayılı Kanun Md. 5).",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4708&MevzuatTur=1&MevzuatTertip=5",
+      "affects": "Yapı sahipleri ve yapı denetim kuruluşları",
+      "oldValue": "Önceki 4708 Md. 5 oranları",
+      "newValue": "%1,75 / %1,5 / %1,25 (alana göre)"
+    }
   ]
 }
