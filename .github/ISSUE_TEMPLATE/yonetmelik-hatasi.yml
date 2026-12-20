@@ -1,0 +1,59 @@
+name: Yönetmelik / hesap hatası bildir
+description: Uygulamadaki bir kural, sayı veya hesap resmî metinle uyuşmuyorsa bildirin.
+title: "[Mevzuat] "
+labels: ["mevzuat-hatasi"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Teşekkürler! Bildirimin doğrulanabilmesi için **resmî kaynak bağlantısı ve madde numarası zorunludur**.
+        Kişisel bilgi, ada/parsel numarası veya adres yazmayın.
+  - type: input
+    id: ekran
+    attributes:
+      label: Uygulamada nerede?
+      placeholder: "ör. Hesap Araçları › Otopark › Büro"
+    validations:
+      required: true
+  - type: input
+    id: uygulama
+    attributes:
+      label: Uygulamanın gösterdiği değer
+      placeholder: "ör. her 40 m² için 1 otopark"
+    validations:
+      required: true
+  - type: input
+    id: dogru
+    attributes:
+      label: Resmî metne göre doğru değer
+      placeholder: "ör. her 50 m² için 1 otopark"
+    validations:
+      required: true
+  - type: input
+    id: madde
+    attributes:
+      label: Yönetmelik ve madde numarası
+      placeholder: "ör. Otopark Yönetmeliği Ek-1, 2- Ticari Amaçlı Binalar"
+    validations:
+      required: true
+  - type: input
+    id: kaynak
+    attributes:
+      label: Resmî Gazete veya mevzuat.gov.tr bağlantısı (tarih ve sayı)
+      placeholder: "https://www.resmigazete.gov.tr/eskiler/2021/03/20210325-12.htm (RG 25.03.2021/31434)"
+    validations:
+      required: true
+  - type: input
+    id: surum
+    attributes:
+      label: Uygulama sürümü
+      placeholder: "Ayarlar › Hakkında (ör. 1.24.0)"
+  - type: dropdown
+    id: tesekkur
+    attributes:
+      label: Düzeltme notunda adınız geçsin mi?
+      options:
+        - Hayır, anonim kalsın
+        - Evet, GitHub kullanıcı adımla teşekkür edilsin
+    validations:
+      required: true
